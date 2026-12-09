@@ -1,20 +1,20 @@
 {
-  "name": "kgb",
-  "package": "kgb",
-  "version": "1.0.0",
-  "title": "مكتبة kgb — مكتبة kgb للغة APL للغة APL",
-  "description": "مكتبة kgb للغة APL. كلمات عربية للغة APL تلف حزمة kgb.",
-  "entry": "kgb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kgb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kgb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kgb"
+ "name": "kgb",
+ "package": "kgb",
+ "version": "1.0.0",
+ "title": "مكتبة kgb للغة APL",
+ "description": "مكتبة kgb للغة APL. كلمات عربية للغة APL تلف حزمة kgb.",
+ "entry": "kgb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kgb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kgb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kgb"
 }
