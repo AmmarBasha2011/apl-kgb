@@ -3,7 +3,7 @@
  "package": "kgb",
  "version": "1.0.0",
  "title": "مكتبة kgb للغة APL",
- "description": "مكتبة kgb للغة APL. كلمات عربية للغة APL تلف حزمة kgb.",
+ "description": "التجسّس على استدعاءات الدوال في الاختبارات بأسماء عربية: وكالة الجواسيس وتحقّقاتها.",
  "entry": "kgb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
